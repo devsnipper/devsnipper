@@ -9,10 +9,7 @@
 *I turn messy data into models, agents and decisions people can use.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-devsnipper-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devsnipper)
-<!-- Add your links, then remove this comment:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge)](https://www.linkedin.com/in/eyram-eliel-afatchao-b41092318)
 
 </div>
 
@@ -76,19 +73,6 @@
 | **AGORA** *(in progress, private)* | Specialist AI agents, supported by machine learning, that manage a portfolio with risk control | Python, pandas, XGBoost *(next)* |
 | **[AlgoSynth](https://github.com/devsnipper/AlgoSynth)** | Automated trading bot for synthetic indices | Python, MetaTrader 5 |
 | **[Movie recommender](https://github.com/devsnipper/Recomandatio-system-project)** | Movie recommendations from association rules | Apriori |
-
----
-
-## 📊 GitHub activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=devsnipper&show_icons=true&hide_border=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=E5E7EB">
-  <img alt="Eliel's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=devsnipper&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=2563EB&text_color=374151">
-</picture>
-
-</div>
 
 ---
 
